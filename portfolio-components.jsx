@@ -226,7 +226,7 @@ const projects = [
       ['Time saved', '≈84 hours handed back every month'],
       ['Built by', 'me: strategy, automation, AI content'],
     ],
-    body: 'When you run lifecycle for two brands across six markets, manual campaign production breaks. I rebuilt the engine end-to-end: AI generates first-draft copy and creative variants for every channel, an internal admin handles set-up and scheduling, and CleverTap orchestrates the journeys. The team now operates at multi-market speed without scaling headcount.',
+    body: 'When you run lifecycle for two brands across seven markets, manual campaign production breaks. I rebuilt the engine end-to-end: AI generates first-draft copy and creative variants for every channel, an internal admin handles set-up and scheduling, and CleverTap orchestrates the journeys. The team now operates at multi-market speed without scaling headcount.',
     highlights: [
       'Channel coverage: push notifications, EDM, in-app pop-ups, short-form video scripts, and blog content all generated and routed from one place.',
       'AI does first-draft copy + localisation per market; humans review and approve. Campaign setup went from hours to minutes.',
